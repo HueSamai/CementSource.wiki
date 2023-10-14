@@ -21,7 +21,7 @@ Then when it is done, to open it in VS code, we run the following command:
 code .
 ```
 
-In VS Code, you will need to go to the extensions tab, by either clicking on the icon on the left, with 4 blocks on it, with one separated, or by clicking on the 'View' menu at the top and selecting 'Extensions', and then searching for and installing the 'C#' extension, so that your code gets highlighted and so that you have autocompletion and code navigation.
+In VS Code, you will need to go to the extensions tab, by either clicking on the icon on the left, made out of 4 blocks, with one separate, or by clicking on the 'View' menu at the top and selecting 'Extensions', and then searching for and installing the 'C#' extension, so that your code gets highlighted and so that you have autocompletion and code navigation.
 
 To build Cement, go to the 'Terminal' menu, and select 'New Terminal'.
 
