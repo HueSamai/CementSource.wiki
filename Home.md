@@ -21,4 +21,4 @@ Installing Cement is simple!
 
 # Modules
 Cement provides categorized tools to modders, called modules, that give them access to game systems, player input, and just general helper classes.  
-[Refer to this wiki page for info and API references]().
+[Refer to this wiki page for info and API references](https://github.com/HueSamai/CementSource/wiki/Modules).
