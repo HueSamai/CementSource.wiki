@@ -84,7 +84,7 @@ A class which manages binding, unbinding, and firing events. An instance of a Ca
 public void bind(Action<Actor> callback)
 ```
 
-Bind a callback (a method) which takes an Actor as an argument, and returns nothing. This method will be added to a list of callbacks, which will get fired, when the specific event associated with the CallbackManager occurs.
+Bind a callback (a method) which takes the Actor (beast) associated with the InputDevice which triggered the input callback, as an argument, and returns nothing. This method will be added to a list of callbacks, which will get fired, when the specific event associated with the CallbackManager occurs.
 
 ### unbind
 
