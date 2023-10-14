@@ -2,16 +2,19 @@
 <img width=400 src="https://github.com/HueSamai/CementSource/blob/master/WikiResources/seament.png?raw=true" />
 </p>
 
-# Sea-ment, the Cement wiki.
+# Seament, the Cement Wiki
 
-Sea-ment is a collection of documentation for all your Cement needs, from getting a simple project setup, to descriptions of all the methods in a Cement Module you would like to use.
+Welcome to the Cement docs! (AKA Seament!)  
+Here you will find tutorials and API references for everyone's favorite BepInEx-based Gang Beasts mod loader.  
 
-## Where to start?
-A great place to start modding is checking out project setup page: [work in progress]
+# Where to Start
+For most users, you only need to install Cement, using the guide below. If you are interested in contributing, [set up a build environment](https://github.com/TheUltimateNuke/CementSource/wiki/Home#building-with-fresh-cement) as well.  
+And for the mod developers, [here is how to set up a modding environment in either Visual Studio Code or Visual Studio Community.]()
 
-## Modules
-
-This is a list of all the Modules, which are built into the Cement library. Each Module is listed here with a brief description. Click on there names to take you to the full page on how to use them.
-
-### [Input Module](tbd)
-Provides a way to know which player pressed a certain key, so that you can map inputs to beasts.
+## Installing Cement
+Installing Cement is simple!  
+- Go to <https://cementgb.github.io/> and click "Download". It is also recommended that you join the Discord server (linked on the website as well) in case you have any problems with the mod loader.  
+- Once the installer finishes downloading, run Gang Beasts.  
+- While Gang Beasts is open, double click on the installer (called CementInstaller/Helper) in your file explorer, wait for it to open, and click Install.  
+- Gang Beasts should close as the installer adds the files.  
+- Once this process is complete, run Gang Beasts. You should see a summary screen upon loading into the game.
