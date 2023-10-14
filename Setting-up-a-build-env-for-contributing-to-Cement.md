@@ -12,17 +12,23 @@ Then create a directory anywhere on your PC to house the Cement source code.
 
 If you are on Windows, open the folder and right click and select 'Open in terminal'.
 Now we need to clone the git repo into the folder with the following command:
-```> git clone https://github.com/HueSamai/CementSource.git .```
+```
+> git clone https://github.com/HueSamai/CementSource.git .
+```
 
 Then when it is done, to open it in VS code, we run the following command:
-```> code .```
+```
+> code .
+```
 
 In VS Code, you will need to go to the extensions tab, by either clicking on the icon on the left, with 4 blocks on it, with one separated, or by clicking on the 'View' menu at the top and selecting 'Extensions', and then searching for and installing the 'C#' extension, so that your code gets highlighted and so that you have autocompletion and code navigation.
 
 To build Cement, go to the 'Terminal' menu, and select 'New Terminal'.
 
 In the newly created terminal, you can build Cement with:
-```> dotnet build```
+```
+> dotnet build
+```
 
 Goodluck, on your Cement journey!
 
