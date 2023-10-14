@@ -2,4 +2,4 @@
 
 Well, then create a GitHub issue with the label 'documentation', detailing what you felt needs to be added to which specific page, and the Cement Team will take a look.
 
-[Take me back home](https://github.com/HueSamai/CementSource/wiki)
+[Home](https://github.com/HueSamai/CementSource/wiki) - [Contributing to Cement](https://github.com/HueSamai/CementSource/wiki/Setting-up-a-build-env-for-contributing-to-Cement) - [Modules](https://github.com/HueSamai/CementSource/wiki/Modules)
