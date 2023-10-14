@@ -20,4 +20,5 @@ void AssignCallback()
 	{
 		beast.primaryColor = Color.magenta;
 	});
-}```
+}
+```
