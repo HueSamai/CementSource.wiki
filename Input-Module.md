@@ -4,8 +4,8 @@
 
 The Input Module provides a way to map inputs to beasts. Let's say you want to turn all beasts who jump, purple. This Module allows you to do that. Here's the code for what I exactly just said:
 
-`
-using InputModule;
+
+`using InputModule;
 
 void AssignCallback()
 {
@@ -19,5 +19,4 @@ void AssignCallback()
 	{
 		beast.primaryColor = Color.magenta;
 	});
-}
-`
+}`
