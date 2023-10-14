@@ -3,6 +3,6 @@ Modules provide modders with convenient tools to aid in tedious aspects of moddi
 Refer to the list below for individual module documentation and reference.  
 
 ***
-- [InputModule](https://github.com/HueSamai/CementSource/wiki/Input-Module)
+- [InputModule](https://github.com/HueSamai/CementSource/wiki/Input-Module): get inputs associated with a player's beast.
 - [PoolingModule]() (link pending)
 - [SceneModule]() (link pending)
