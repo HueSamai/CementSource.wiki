@@ -49,24 +49,24 @@ LatestVersion=https://raw.githubusercontent.com/HueSamai/Gore/master/version
 # Parameters used by Cement
 Now that you understand the syntax behind Cement, we need to go over all the reserved parameters and attributes Cement uses to store and read info about mods.
 
-If a parameter is required for Cement to load your mod, a '*' will be put next to the name, otherwise if it is not required but recommended a '!' will be put next to it.
+If a parameter is required for Cement to load your mod, a '(*)' will be put next to the name, otherwise if it is not required but recommended a '(!)' will be put next to it.
 
-## Name*
+## Name(*)
 Stores the name of a mod.
 
-## Author*
+## Author(*)
 Stores the author(s) of a mod.
 
-## Links*
+## Links(*)
 Stores the links to dependencies of a mod, with each link being separated by a ','.
 
-## LatestVersion*
+## LatestVersion(*)
 Stores a link which contains the latest version of a mod. This is used by cement to see if the mod should be updated or not.
 
-## Message!
+## Message(!)
 Stores the message that gets displayed on the Cement Summary. The Message value can also be a link which returns the message that needs to be displayed. Cement figures out by itself if your Message value is a link or a message, without you having to tell it.
 
-## CementFile!
+## CementFile(!)
 Stores a link which will return the contents of the Cement file. This allows you to add another dependency to 'Links' or maybe change a parameter name, or add a new parameter for storing a new setting, without users having to install a new Cement file.
 
 ## CurrentVersion
