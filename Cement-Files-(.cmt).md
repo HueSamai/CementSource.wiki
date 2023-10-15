@@ -31,7 +31,7 @@ In this example, the parameter has two attributes, 'Editable' and 'Boolean', it 
 ## An example of a Cement file, with multiple parameters
 This Cement file comes from the Gore mod.
 
-```python
+```yaml
 Name=Gore
 Author=dotpy
 Message=This is a custom message!
