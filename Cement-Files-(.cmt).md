@@ -29,9 +29,13 @@ Here's an example of a completed Cement parameter:
 In this example, the parameter has two attributes, 'Editable' and 'Boolean', it has a name of 'UseCustomMenu', and a value of 'true'.
 
 ## An example of a Cement file, with multiple parameters
+This Cement file comes from the Gore mod.
 
-```yaml
-Name=ExampleMod
-Author=ExampleAuthor
-[Editable] [Boolean] TurnPlayerPurple=false
+```json
+Name=Gore
+Author=dotpy
+Message=This is a custom message!
+[Editable] [Float] VelocityThreshold=14
+Links=https://raw.githubusercontent.com/HueSamai/Gore/master/Gore.dll,https://raw.githubusercontent.com/HueSamai/Gore/master/gore,https://raw.githubusercontent.com/CementGB/modules/main/PoolingModule/PoolingModule.cmt
+LatestVersion=https://raw.githubusercontent.com/HueSamai/Gore/master/version
 ```
