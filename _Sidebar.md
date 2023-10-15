@@ -1,4 +1,4 @@
-### __[Home and installation guide](https://github.com/HueSamai/CementSource/wiki)__
+_[Home and installation guide](https://github.com/HueSamai/CementSource/wiki)_
 # Tutorials
 * [Setting up a build environment for contributing](https://github.com/HueSamai/CementSource/wiki/Setting-up-a-build-env-for-contributing-to-Cement)
 * [Creating a simple test mod]() (link pending)
