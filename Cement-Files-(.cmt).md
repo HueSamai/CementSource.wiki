@@ -36,6 +36,6 @@ Name=Gore
 Author=dotpy
 Message=This is a custom message!
 [Editable] [Float] VelocityThreshold=14
-Links=https://raw.githubusercontent.com/HueSamai/Gore/master/Gore.dll,https://raw.githubusercontent.com/HueSamai/Gore/master/gore,https://raw.githubusercontent.com/CementGB/modules/main/PoolingModule/PoolingModule.cmt
+Links=https://raw.githubusercontent.com/HueSamai/Gore/master/Gore.dll,https://raw.githubusercontent.com/HueSamai/Gore/master/gore
 LatestVersion=https://raw.githubusercontent.com/HueSamai/Gore/master/version
 ```
