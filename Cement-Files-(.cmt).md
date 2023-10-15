@@ -8,7 +8,7 @@ The parameter name, acts as the key, to which we can access the parameter value 
 Attributes are a way to give additional information about a parameter. One easy example of this to understand, is the mod menu. The mod menu identifies which parameters are editable, by looking for all parameters tagged with the 'Editable' attribute. The mod menu also uses attributes to check what data type a specific parameter is. For instance, if a parameter has a 'Float', 'Integer', 'String', or 'Boolean' attribute, it will handle how the values are read from the user.
 
 These are how attributes are declared in a parameter:
-```yaml
+```
 [Editable] [Float]
 ```
 
@@ -22,7 +22,7 @@ After the parameter name comes an '=' sign, to let Cement know the characters af
 IMPORTANT NOTE: whitespace is removed after attributes but not before and after the '=' sign.
 
 Here's an example of a completed Cement parameter:
-```yaml
+```
 [Editable] [Boolean] UseCustomMenu=true
 ```
 
@@ -31,7 +31,7 @@ In this example, the parameter has two attributes, 'Editable' and 'Boolean', it 
 ## An example of a Cement file, with multiple parameters
 This Cement file comes from the Gore mod.
 
-```yaml
+```
 Name=Gore
 Author=dotpy
 Message=This is a custom message!
