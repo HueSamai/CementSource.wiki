@@ -6,8 +6,9 @@ The Input Module provides a way to map inputs to beasts. Let's say you want to t
 
 
 ```cs
-using InputModule;
+using CementTools.Modules.InputModule;
 
+// these methods will go in a CementMod
 void AssignCallback()
 {
 	// for keyboards
