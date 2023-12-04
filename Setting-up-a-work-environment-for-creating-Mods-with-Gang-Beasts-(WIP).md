@@ -5,7 +5,7 @@ To briefly explain, we are going to create a solution to house all of our Mod C#
 # Downloading Visual Studio
 I'm leaving this blank for now. Just download Visual Studio as well as .NET
 
-# Creating a solution
+# Creating a solution and project
 Open Visual Studio, and select the 'Create a new project' option on the right.
 
 Then you want to select the 'Class Library' option, and click 'Next', in the bottom right corner.
@@ -27,4 +27,4 @@ Boom! You've created a project!
 # Managing mods
 To create a new mod project in your solution, right click on your solution in the Solution Explorer on the left, or click on File in the menu at the top, on the left. 
 
-Then select 'Add', and 'New Project'. The process will be similar to the above [Creating a solution](https://github.com/HueSamai/CementSource/wiki/Setting-up-a-work-environment-for-creating-Mods-with-Gang-Beasts-(WIP)#creating-a-solution) section.
+Then select 'Add', and 'New Project'. The process will be similar to the above 'Creating a solution' section.
