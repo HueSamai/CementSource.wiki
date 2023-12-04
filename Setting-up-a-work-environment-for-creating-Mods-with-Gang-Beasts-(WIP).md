@@ -17,8 +17,14 @@ Then fill out on the following page, your project name (the name of your Mod), y
 On the next page, you will see a drop down of which .NET framework you want to use. Select '.NET standard 2.0'.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/9c65cd31-d8c4-4590-9670-1068d41c75d6)
 
-Then click 'Create'.
+Then click 'Create'. It will take a bit to create your project, just wait.
+
+Once it's done you should see a screen like this:
+![image](https://github.com/HueSamai/CementSource/assets/41068713/9142a77c-49d9-46f9-aeac-6d7c5a6d7f73)
 
 Boom! You've created a project!
 
 # Managing mods
+To create a new mod project in your solution, right click on your solution in the Solution Explorer on the left, or click on File in the menu at the top, on the left. 
+
+Then select 'Add', and 'New Project'. The process will be similar to the above 'Creating a solution' section.
