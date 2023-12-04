@@ -27,4 +27,4 @@ Boom! You've created a project!
 # Managing mods
 To create a new mod project in your solution, right click on your solution in the Solution Explorer on the left, or click on File in the menu at the top, on the left. 
 
-Then select 'Add', and 'New Project'. The process will be similar to the above 'Creating a solution' section.
+Then select 'Add', and 'New Project'. The process will be similar to the above ![Creating a solution](https://github.com/HueSamai/CementSource/wiki/Setting-up-a-work-environment-for-creating-Mods-with-Gang-Beasts-(WIP)#creating-a-solution) section.
