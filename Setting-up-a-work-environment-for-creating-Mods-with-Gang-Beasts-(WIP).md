@@ -47,7 +47,9 @@ Then right click on it and select, 'Add project reference'.
 
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/c1eeb2fb-87cb-44b4-96d2-786511058517)
 
+
 On the menu that popped up, select 'Browse'.
+
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/41e37341-e146-4ae9-857c-64ff6a8ebcad)
 
 Locate your Gang Beasts folder, go into the 'Gang Beasts_Data', and then the 'Managed' folder, and select the 'Assembly-CSharp.dll' file.
