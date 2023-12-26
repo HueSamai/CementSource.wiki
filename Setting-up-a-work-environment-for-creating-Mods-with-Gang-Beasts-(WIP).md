@@ -68,9 +68,40 @@ Then to add the 'Cement.dll', click 'Browse' again, and go back to your Gang Bea
 Now you can click 'Ok', and then wait a bit for the menu to disappear and the '.dll' files to be added as dependencies.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/56571fb6-ed33-4c74-b2f2-db3981942dc0)
 
-# Hosting files on GitHub, in order to create Cement files
+## Adding necessary files
+We need to add helper files for our Cement mod, which will be hosted somewhere online, so that Cement can access information of our mods, such as the Latest version of our mods, to know if it should install a later version, the message to display when our mod is loaded, and the latest version of the Cement file for our mod, so that if we ever add new dependencies or parameters, the cement file gets updated automatically.
 
-In order for our Cement files to work, we need a site to host them on. GitHub is a very good choice, and also has version control, as well as allowing multiple creators to collaborate. If you don't know how Cement files work, click [here](https://github.com/HueSamai/CementSource/wiki/Cement-Files-(.cmt)).
+You should go [here](https://github.com/HueSamai/CementSource/wiki/Cement-Files-(.cmt)) to read more about Cement files, and how they are read by Cement,  so that you know what you need for your mod to work.
+
+To Add any file, right click on the Project you want to add the file to, then click on 'Add', and then 'New Item...'.
+![image](https://github.com/HueSamai/CementSource/assets/41068713/74a6a6b2-6942-4343-845d-99dc193b13c3)
+
+A menu will pop up with a list of options to pick from. Pick the 'Text File' one.
+![image](https://github.com/HueSamai/CementSource/assets/41068713/e8c4afc9-2cbe-4872-90dd-d3040a23f462)
+
+If you can't find the 'Text File' option, you can always search for it in the top right.
+
+At the bottom there will be a field to enter a name for your text file, as well as an extension. Any extension will work here, except for no extension. If no extension is provided it will default to '.txt'.
+
+When you've given your file the name and extension, you can click 'Add', in the bottom right.
+![image](https://github.com/HueSamai/CementSource/assets/41068713/5b24f65c-d053-4477-ba24-08a19e8343ab)
+
+Now let's create all the files we need. You don't have to do them in any specific order. 
+
+* You need to create a file to store the Latest Version of your mod. This can be called anything but I usually call mine 'version.txt'
+* You need to create a file to store the message that your mod displays. I usually call this 'message.txt'.
+
+Note: You don't actually need to a file for the message of your mod, but it is better practice to have one, in case you want to change it. Otherwise you can just have a static message in the Cement file. Also if your message file is modified, you don't need to publish a new version of the mod, because Cement fetches the message every time it loads the game, so it will automatically update, without you issuing a new version. Don't worry if you don't know how to publish a new version, it will be discussed later on.
+
+* You need to create a cement file. This file MUST have the '.cmt' extension, so when adding a file, make sure you delete the '.txt' extension and give it a '.cmt' one. The name of this file can be anything, but obviously it would be the best practice to call it the name of your mod.
+
+Now we're all done with adding all the files we need! We still need to fill out their contents, but in order to do that you need to read the section on 'Hosting files on GitHub' first, and then return here. If you've already setup a GitHub repo for your project, then you don't need to do it again.
+
+
+
+# Hosting files on GitHub
+
+In order for our Cement files to work, we need a site to host them on. GitHub is a very good choice, and also has version control, as well as allowing multiple creators to collaborate. If you don't know how Cement files work, click [here](https://github.com/HueSamai/CementSource/wiki/Cement-Files-(.cmt)) to go to the wiki page on them. You only need to setup a GitHub repo once, for your whole solution, so only when you create your first mod. After that, it will be setup for all your other mods you create in that solution.
 
 Firstly you need to go to [GitHub](https://github.com), the site you are currently on, and create an account. Then go [here](https://git-scm.com/downloads) to download git, which allows you to publish changes to GitHub.
 
