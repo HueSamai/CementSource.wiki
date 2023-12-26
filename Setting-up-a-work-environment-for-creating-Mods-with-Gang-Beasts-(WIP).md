@@ -75,7 +75,10 @@ In order for our Cement files to work, we need a site to host them on. GitHub is
 Firstly you need to go to [GitHub](https://github.com), the site you are currently on, and create an account. Then go [here](https://git-scm.com/downloads) to download git, which allows you to publish changes to GitHub.
 
 Then in Visual Studio, click on 'Git', at the top, and then 'Create Git Repository...'. This will create a new repository, to which we can upload our mod files to, for ALL our mods. Therefore, we can have all our mods in on place instead of having a new repo, for every single mod we make.
+
+
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/e242607f-1125-425e-a247-8d75c3891b3b)
+
 
 Make sure on the left you select 'GitHub' as the remote location.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/9cad9c3e-1a3f-45a4-ba4d-92633c67db41)
