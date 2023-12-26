@@ -40,9 +40,11 @@ You are going to need to add dependencies, so that your project can access the c
 I'm going to go through the process of adding the required Gang Beasts '.dll's, and the 'Cement.dll', which contains the source code of Cement, but the process for adding another dependency is the same.
 
 Start by finding the project you want to add a dependency to in the solution explorer, and going to 'Dependencies'.
+
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/59612279-955a-4dfa-ab57-4ff0695cdfe3)
 
 Then right click on it and select, 'Add project reference'.
+
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/c1eeb2fb-87cb-44b4-96d2-786511058517)
 
 On the menu that popped up, select 'Browse'.
