@@ -64,7 +64,24 @@ Then to add the 'Cement.dll', click 'Browse' again, and go back to your Gang Bea
 Now you can click 'Ok', and then wait a bit for the menu to disappear and the '.dll' files to be added as dependencies.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/56571fb6-ed33-4c74-b2f2-db3981942dc0)
 
-## Creating necessary files
-All Cement mods need a '.cmt' file which contains data about your mod. Go [here](https://github.com/HueSamai/CementSource/wiki/Cement-Files-(.cmt)) to learn more about cement files.
+# Hosting files on GitHub, in order to create Cement files
 
-Once you've read that, you will realise we need to create a 'message' and 'version' file, to store our mod's message and the latest version of our mod.
+In order for our Cement files to work, we need a site to host them on. GitHub is a very good choice, and also has version control, as well as allowing multiple creators to collaborate. If you don't know how Cement files work, click [here](https://github.com/HueSamai/CementSource/wiki/Cement-Files-(.cmt)).
+
+Firstly you need to go to [GitHub](https://github.com), the site you are currently on, and create an account. Then go [here](https://git-scm.com/downloads) to download git, which allows you to publish changes to GitHub.
+
+Then in Visual Studio, click on 'Git', at the top, and then 'Create Git Repository...'. This will create a new repository, to which we can upload our mod files to, for ALL our mods. Therefore, we can have all our mods in on place instead of having a new repo, for every single mod we make.
+
+Make sure on the left you select 'GitHub' as the remote location.
+![image](https://github.com/HueSamai/CementSource/assets/41068713/9cad9c3e-1a3f-45a4-ba4d-92633c67db41)
+
+
+IMPORTANT! Make sure 'Private repository' is UNCHECKED. You NEED your repo to be public, otherwise Cement won't be able to access them and therefore won't be able to download them.
+![image](https://github.com/HueSamai/CementSource/assets/41068713/3634905b-b5a7-4c66-9c8e-7bf1a680890b)
+
+
+Under account, if you don't have any account selected, click on the button next to 'Account' and then click on 'Add a new account', it will ask to open your browser, and then might want you to log in to GitHub, and also click on an Allow button, to allow Visual Studio to access some parts of your account. This is just so that Visual Studio can push files to GitHub for you.
+![image](https://github.com/HueSamai/CementSource/assets/41068713/a407c895-4945-4166-a6f8-898afa0b0b4e)
+
+Then click on 'Create and Push' in the bottom right of the menu.
+![image](https://github.com/HueSamai/CementSource/assets/41068713/33e9edbc-b4fd-4d87-91c7-34556dbf16db)
