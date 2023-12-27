@@ -238,12 +238,19 @@ Make sure on the left you select 'GitHub' as the remote location.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/9cad9c3e-1a3f-45a4-ba4d-92633c67db41)
 
 IMPORTANT! Make sure 'Private repository' is UNCHECKED. You NEED your repo to be public, otherwise Cement won't be able to access them and therefore won't be able to download them.
+
+
+
+
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/3634905b-b5a7-4c66-9c8e-7bf1a680890b)
 
 Under account, if you don't have any account selected, click on the button next to 'Account' and then click on 'Add a new account', it will ask to open your browser, and then might want you to log in to GitHub, and also click on an Allow button, to allow Visual Studio to access some parts of your account. This is just so that Visual Studio can push files to GitHub for you.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/a407c895-4945-4166-a6f8-898afa0b0b4e)
 
 Then click on 'Create and Push' in the bottom right of the menu.
+
+
+
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/33e9edbc-b4fd-4d87-91c7-34556dbf16db)
 
 
@@ -252,6 +259,9 @@ Then click on 'Create and Push' in the bottom right of the menu.
 We need a way to actually upload the files to GitHub. It will automatically upload all the files in their current state when we first create the repo, but not constantly update them automatically. To update them we need to go to the 'Git' menu.
 
 To do this, click on 'Git' at the top of the Visual Studio window, next to 'View' and 'Project', and then select 'Commit or Stash...'.
+
+
+
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/9796dcfa-eba6-4306-a676-8e9e5214b375)
 
 
@@ -259,12 +269,17 @@ To do this, click on 'Git' at the top of the Visual Studio window, next to 'View
 A new menu will pop up on the side, which will allow you to stage changes, which basically means select the changes you want to be committed and then pushed up to GitHub, and then commit and push those changes to GitHub.
 
 You can stage a specific change to a file by hovering over that file then clicking the '+' button next to it.
+
+
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/d1e0c39f-1f53-4f84-bda7-4f8e1a8f0b98)
 
 
 
 
 If you want to stage all the changes you made, then just click the '+' button next to the 'Changes' heading.
+
+
+
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/f6eb1716-a514-4d39-8c97-d71e7631b5b6)
 
 
@@ -290,21 +305,33 @@ Note: if you don't know exactly what are branches and are a bit confused just le
 ***
 
 Then you can type in a message for what changes you made in the message field, and when you are ready click the 'Commit Staged' button. 
+
+
+
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/8d6af9f4-ba6a-41c0-a558-140e0533645c)
 
 
 
 If it was successful the message  and changes should disappear and a message in a yellow box should appear that says: 'Commit <something> created locally'
+
+
+
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/ba5a1281-d7f7-4508-9b14-7c0c5792457a)
 
 
 
 Committing will only create a new version of your project on your side (that's why it says Commit created locally) but it won't update on GitHub yet. To do that, we must click on the up arrow next to 'master', which is labelled 'Push', when we hover over it.
+
+
+
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/7d6e9955-c6fc-4c5a-998a-08d35c93fe35)
 
 
 
 After clicking it, it will take a while to upload all the changes before a new message in a yellow box will appear to say the push was a success.
+
+
+
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/1b6af351-0c8e-4bc3-bb2f-bced3cceaab8)
 
 
