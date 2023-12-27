@@ -363,7 +363,9 @@ After clicking it, it will take a while to upload all the changes before a new m
 
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/1b6af351-0c8e-4bc3-bb2f-bced3cceaab8)
 
+<br/>
 
+You can now click on the 'x' at the top right of the menu, to close it and return to the solution explorer.
 
 
  
