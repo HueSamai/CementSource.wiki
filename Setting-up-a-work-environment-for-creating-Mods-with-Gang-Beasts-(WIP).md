@@ -22,9 +22,26 @@ Then click 'Create'. It will take a bit to create your project, just wait.
 Once it's done you should see a screen like this:
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/9142a77c-49d9-46f9-aeac-6d7c5a6d7f73)
 
-Boom! You've created a project!
+Now we are going to create a build folder.
 
-To get it ready we still need to do two more things. Right click on your project, then click 'Add', and then on 'New Folder...', and call it: "build". Make sure it is spelled EXACTLY the same.
+Right click on your project.
+Your project is the item in the solution explorer which has the C# in the box next to the name:
+<br/>
+![image](https://github.com/HueSamai/CementSource/assets/41068713/3516a02f-914e-47e6-8a90-fb273e2efc27)
+<br/>
+
+***
+
+<b>
+Note: if you can't find the solution explorer, click on 'View' right at the top of the Visual Studio window, next to 'Edit' and 'Git', and then click on 'Solution Explorer'.
+</b>
+
+***
+
+Then click 'Add', and then on 'New Folder...'.
+![image](https://github.com/HueSamai/CementSource/assets/41068713/316652a3-50d2-4b48-91bb-40bfda6c03e8)
+
+And call it: "build". Make sure it is spelled EXACTLY the same.
 
 Now double click on your project on the left in the solution explorer, and paste the following lines of code before the `</Project>` but after the `</ItemGroup>`:
 
@@ -39,6 +56,8 @@ It should look like this:
 
 This will just make it so that our '.DLL' (Dynamic Linked Library), the file that contains all the code of our mod, is in an easier to access location, so that it makes setting up our Cement file a bit easier.
 
+And boom! You've created a project!
+
 # Managing mods
 
 ## Creating a new mod project
@@ -48,6 +67,8 @@ Then select 'Add', and 'New Project'. The menus will be similar to the above 'Cr
 
 You must select a 'Class Library' project, like before, then click 'Next'. 
 There won't be a solution name field, so just fill out the project name, which is the name of your mod, and DON'T change the location, then click 'Next', and then 'Create', on the next page.
+
+Repeat the process of creating a 'build' folder, discussed in the previous section.
 
 ## Adding dependencies
 You are going to need to add dependencies, so that your project can access the code from other projects, especially from Cement and Gang Beasts.
