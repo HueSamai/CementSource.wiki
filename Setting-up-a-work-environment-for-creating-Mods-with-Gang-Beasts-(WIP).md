@@ -99,7 +99,11 @@ On the menu that popped up, select 'Browse'.
 Locate your Gang Beasts folder, go into the 'Gang Beasts_Data', and then the 'Managed' folder, and select the 'Assembly-CSharp.dll' file.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/1f86a3e6-634d-477a-859e-484e98e0fef2)
 
-You also want to scroll down, hold in control (to select multiple files), and select the 'UnityEngine.CoreModule.dll'.
+***
+
+You also want to scroll down, hold in control (to select multiple files), and select the 'UnityEngine.CoreModule.dll', as well as the 'UnityEngine.dll' file.
+
+***
 
 Then you can click 'Add', in the bottom right.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/c9685ae6-8c3c-4711-847b-2bc4dccef426)
@@ -115,10 +119,12 @@ Note: If you ever get an error saying you are missing a dependency, you will mos
 Then to add the 'Cement.dll', click 'Browse' again, and go back to your Gang Beasts' folder, but this time, go into your 'BepInEx' folder, then 'plugins', then 'Cement', and then select the 'Cement.dll' file, and click 'Add' in the bottom right.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/e55cba86-ba41-4f2c-a87f-dafe502224e3)
 
+We're also going to have to add the 'BepInEx.dll' file, so similar to the other times, click 'Browse' then go to your Gang Beasts' folder and go to the 'BepInEx' folder again, but then into 'core', and then select the 'BepInEx.dll' file and click 'Add'.
+
+You should have five '.dll' files added as dependencies now. If you don't go, back and read again to make sure you added all of them. 
 
 Now you can click 'Ok', and then wait a bit for the menu to disappear and the '.dll' files to be added as dependencies.
-![image](https://github.com/HueSamai/CementSource/assets/41068713/56571fb6-ed33-4c74-b2f2-db3981942dc0)
-
+![image](https://github.com/HueSamai/CementSource/assets/41068713/fe3c3423-fdc3-47e8-9de7-739f8ded9d77)
 
 ## Adding necessary files
 We need to add helper files for our Cement mod, which will be hosted somewhere online, so that Cement can access information of our mods, such as the Latest version of our mods, to know if it should install a later version, the message to display when our mod is loaded, and the latest version of the Cement file for our mod, so that if we ever add new dependencies or parameters, the cement file gets updated automatically.
