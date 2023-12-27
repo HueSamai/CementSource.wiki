@@ -76,9 +76,11 @@ Then you can click 'Add', in the bottom right.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/c9685ae6-8c3c-4711-847b-2bc4dccef426)
 
 ***
+
 <b>
 Note: If you ever get an error saying you are missing a dependency, you will most probably find the '.dll' file in the 'Managed' folder. All of the Unity modules, for Physics, UI, Audio, etc. are found in this folder, and if you want to work with those things, you will need to add those dependencies.
 </b>
+
 ***
 
 Then to add the 'Cement.dll', click 'Browse' again, and go back to your Gang Beasts' folder, but this time, go into your 'BepInEx' folder, then 'plugins', then 'Cement', and then select the 'Cement.dll' file, and click 'Add' in the bottom right.
@@ -114,9 +116,11 @@ Now let's create all the files we need. You don't have to do them in any specifi
 * You need to create a file to store the message that your mod displays. I usually call this 'message.txt'.
 
 ***
+
 <b>
 Note: You don't actually need to a file for the message of your mod, but it is better practice to have one, in case you want to change it. Otherwise you can just have a static message in the Cement file. Also if your message file is modified, you don't need to publish a new version of the mod, because Cement fetches the message every time it loads the game, so it will automatically update, without you issuing a new version. Don't worry if you don't know how to publish a new version, it will be discussed later on.
 </b>
+
 ***
 
 * You need to create a cement file. This file MUST have the '.cmt' extension, so when adding a file, make sure you delete the '.txt' extension and give it a '.cmt' one. The name of this file can be anything, but obviously it would be the best practice to call it the name of your mod.
@@ -141,8 +145,9 @@ In order to fill out these fields you need to have your file hosted somewhere. I
 
 We need to supply links to the files we are using. If we are hosting on GitHub all our links will look like this:
 
-```
-https://github.com/{your github username}/{the name of your repo}/raw/{the name of the branch you are using}/{the name of your mod}/{the path to the file you want}
+```html
+https://github.com/{your github username}/{the name of your repo}/raw/{the name of the branch you are using}/
+{the name of your mod}/{the path to the file you want}
 ```
 
 If you look at the link, you will see there is a "raw" hidden in there. This tells GitHub to just send the raw data of the file and not all the website's contents, which is exactly what we want.
@@ -157,9 +162,9 @@ This is everything except the last path to the file I want. You might not know w
 
 Now once we have our base link we can just add the paths to our different files. All the paths are just the paths relative to our mod's directory. So for the version, since my file is just called 'version.txt' and is in the root folder, I'm just going to add 'version.txt' to the end of my base link. So it becomes:
 
-```
-https://github.com/HueSamai/TutorialModsSolution/raw/master/TutorialMod/version.txt
-```
+
+https://github.com/HueSamai/TutorialModsSolution/raw/master/TutorialMod/<p style="color:green">version.txt</p>
+
 
 As you can see in the photo, my 'version.txt' file is in the root mod folder.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/64783028-267d-40fa-8817-eb9deb97aac2)
@@ -174,9 +179,11 @@ https://github.com/HueSamai/TutorialModsSolution/raw/master/TutorialMod/message.
 But now if we want to create a link for our '.DLL' we can't just add the name of our file to the end, because it is in the build directory/folder. So we must add: build/{name of your mod}.dll
 
 ***
+
 <b>
 Note: if you don't have a .DLL file it's because you haven't built your mod yet. Don't worry, just use the same name as your project name, and then just add '.dll' to it, or right click on your project in the solution explorer and click on "Build" and if that doesn't work, "Rebuild".
 </b>
+
 ***
 
 Mine becomes:
@@ -275,9 +282,11 @@ If you are creating a new branch just fill out the name of the branch in the pop
 
 
 ***
+
 <b>
 Note: if you don't know exactly what are branches and are a bit confused just leave the branch as it was. Only change it if you know what they are used for.
 </b>
+
 ***
 
 Then you can type in a message for what changes you made in the message field, and when you are ready click the 'Commit Staged' button. 
