@@ -24,6 +24,21 @@ Once it's done you should see a screen like this:
 
 Boom! You've created a project!
 
+To get it ready we still need to do two more things. Right click on your project, then click 'Add', and then on 'New Folder...', and call it: "build". Make sure it is spelled EXACTLY the same.
+
+Now double click on your project on the left in the solution explorer, and paste the following lines of code before the '</Project>' but after the '</ItemGroup>':
+
+```csharp
+  <Target Name="PostBuild" AfterTargets="PostBuildEvent">
+	<Exec Command="COPY &quot;$(TargetPath)&quot; build" />
+  </Target>
+```
+
+It should look like this:
+![image](https://github.com/HueSamai/CementSource/assets/41068713/482fbf5a-af8d-4ada-bfdf-902bbe272d30)
+
+This will just make it so that our '.DLL' (Dynamic Linked Library), the file that contains all the code of our mod, is in an easier to access location, so that it makes setting up our Cement file a bit easier.
+
 # Managing mods
 
 ## Creating a new mod project
@@ -95,9 +110,93 @@ Note: You don't actually need to a file for the message of your mod, but it is b
 
 * You need to create a cement file. This file MUST have the '.cmt' extension, so when adding a file, make sure you delete the '.txt' extension and give it a '.cmt' one. The name of this file can be anything, but obviously it would be the best practice to call it the name of your mod.
 
+## Filling out contents of necessary files
+
 Now we're all done with adding all the files we need! We still need to fill out their contents, but in order to do that you need to read the section on 'Hosting files on GitHub' first, and then return here. If you've already setup a GitHub repo for your project, then you don't need to do it again.
 
+The version and message files are easy to fill out. 
 
+The message file can contain anything you'd like, but best practice is to include a description of what the mod does and instructions if they are needed.
+
+The version file should just contain the latest version of the mod. This is so that Cement knows when it should be updated. If you read the Cement file wiki page you will know there is a CurrentVersion parameter that Cement uses to keep track of the version installed of the mod. Cement fetches the latest version from the file given in the Cement file and checks to see if it matches the current version of the mod installed. If they don't match, the mod is installed again to update it, and then the CurrentVersion parameter is updated by copying over the new contents of the version file into the CurrentVersion parameter. So if you want to update your mod, and make sure that everybody gets the new update, you just need to change the contents of the version file.
+
+You can use any version scheme, as long as a version name never repeats. I use semantic versioning, where there are three parts to the current version, for example: "1.0.0" or "0.2.0", where the digits encode for Major.Minor.Patch. So if a major change is made, the major part will increment, if the minor change is made the minor part will be incremented, and so on. But you can also just use plain old numbers: the version starts at "1", then the next update will be "2", and so on. Anything works here. Just make sure old version names don't repeat, because it will lead to cases where somebody with an older version might not have their mod updated.
+
+Now for filling out the Cement file. I'm not going to go over all the parameters, just the major ones. Make sure you read the Cement file wiki page before continuing.
+
+The fields I'm going to go over are: 'LatestVersion', 'Message', 'CementFile', and 'Links'
+
+In order to fill out these fields you need to have your file hosted somewhere. In this tutorial we will be covering how to fill out these fields if your files are hosted on GitHub.
+
+We need to supply links to the files we are using. If we are hosting on GitHub all our links will look like this:
+
+```
+https://github.com/{your github username}/{the name of your repo}/raw/{the name of the branch you are using}/{the name of your mod}/{the path to the file you want}
+```
+
+If you look at the link, you will see there is a "raw" hidden in there. This tells GitHub to just send the raw data of the file and not all the website's contents, which is exactly what we want.
+
+The first part of the link will stay the same for all your links for your Cement file, except the last little bit of the path to the file. So let's fill out the whole first part of the link. For me it will look like this:
+
+```
+https://github.com/HueSamai/TutorialModsSolution/raw/master/TutorialMod/
+```
+
+This is everything except the last path to the file I want. You might not know what to fill in for the branch name, if you followed this tutorial on making a GitHub repo, you should use 'master', like I did. We will discuss branches later, because we will need to create another branch of our project to test our mod, once we've already published it. For now, all you need to know are branches are just different "versions" of your project.
+
+Now once we have our base link we can just add the paths to our different files. All the paths are just the paths relative to our mod's directory. So for the version, since my file is just called 'version.txt' and is in the root folder, I'm just going to add 'version.txt' to the end of my base link. So it becomes:
+
+```
+https://github.com/HueSamai/TutorialModsSolution/raw/master/TutorialMod/version.txt
+```
+
+As you can see in the photo, my 'version.txt' file is in the root mod folder.
+![image](https://github.com/HueSamai/CementSource/assets/41068713/64783028-267d-40fa-8817-eb9deb97aac2)
+
+
+The same is true for my 'message.txt' file, so I can just add 'message.txt' to my base link:
+
+```
+https://github.com/HueSamai/TutorialModsSolution/raw/master/TutorialMod/message.txt
+```
+
+But now if we want to create a link for our '.DLL' we can't just add the name of our file to the end, because it is in the build directory/folder. So we must add: build/{name of your mod}.dll
+
+Note: if you don't have a .DLL file it's because you haven't built your mod yet. Don't worry, just use the same name as your project name, and then just add '.dll' to it, or right click on your project in the solution explorer and click on "Build" and if that doesn't work, "Rebuild".
+
+Mine becomes:
+```
+https://github.com/HueSamai/TutorialModsSolution/raw/master/TutorialMod/build/TutorialMod.dll
+```
+
+The 'TutorialMod.dll' file is not in the root directory, but under the build directory.
+![image](https://github.com/HueSamai/CementSource/assets/41068713/07b8af52-8f79-4a55-8eaf-dd82590d24b5)
+
+
+With the same process I can figure out the link to my Cement file is:
+```
+https://github.com/HueSamai/TutorialModsSolution/raw/master/TutorialMod/TutorialMod.cmt
+```
+
+![image](https://github.com/HueSamai/CementSource/assets/41068713/459fa617-7081-4989-86e3-734ecc6a4c11)
+
+
+Hopefully you can now make links of your own without the need of my help, but you can always return this guide if you are struggling. We can now use these links to add values to our Cement file.
+
+This is now the contents of my Cement file after filling out all the info:
+
+```
+Name=Tutorial Mod
+Author=dotpy
+Links=https://github.com/HueSamai/TutorialModsSolution/raw/master/TutorialMod/build/TutorialMod.dll
+CementFile=https://github.com/HueSamai/TutorialModsSolution/raw/master/TutorialMod/TutorialMod.cmt
+Message=https://github.com/HueSamai/TutorialModsSolution/raw/master/TutorialMod/message.txt
+LatestVersion=https://github.com/HueSamai/TutorialModsSolution/raw/master/TutorialMod/version.txt
+```
+
+Yours should look similar.
+
+Okay but before going, we still need to push our changes to GitHub, because if we created these files on our machine it doesn't automatically create them on GitHub, so remember to push your changes to GitHub. Look in the below section to see how to do that, if you don't know or can't remember.
 
 # Hosting files on GitHub
 
@@ -122,3 +221,42 @@ Under account, if you don't have any account selected, click on the button next 
 
 Then click on 'Create and Push' in the bottom right of the menu.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/33e9edbc-b4fd-4d87-91c7-34556dbf16db)
+
+## Pushing changes to GitHub
+We need a way to actually upload the files to GitHub. It will automatically upload all the files in their current state when we first create the repo, but not constantly update them automatically. To update them we need to go to the 'Git' menu.
+
+To do this, click on 'Git' at the top of the Visual Studio window, next to 'View' and 'Project', and then select 'Commit or Stash...'.
+![image](https://github.com/HueSamai/CementSource/assets/41068713/9796dcfa-eba6-4306-a676-8e9e5214b375)
+
+A new menu will pop up on the side, which will allow you to stage changes, which basically means select the changes you want to be committed and then pushed up to GitHub, and then commit and push those changes to GitHub.
+
+You can stage a specific change to a file by hovering over that file then clicking the '+' button next to it.
+![image](https://github.com/HueSamai/CementSource/assets/41068713/d1e0c39f-1f53-4f84-bda7-4f8e1a8f0b98)
+
+
+If you want to stage all the changes you made, then just click the '+' button next to the 'Changes' heading.
+![image](https://github.com/HueSamai/CementSource/assets/41068713/f6eb1716-a514-4d39-8c97-d71e7631b5b6)
+
+If you want to change the branch you are committing to, you can click on the drop down box which has the name of the current branch right at the top of the menu, and then select a different branch, if there is one, or create a new branch by clicking on the 'New Branch' button. This allows you to either make changes to the development branch or the main branch, once you want to publish an update.
+![image](https://github.com/HueSamai/CementSource/assets/41068713/be4925e0-6ff8-413f-8869-185f83bfc8d5)
+
+![image](https://github.com/HueSamai/CementSource/assets/41068713/6fe4e23f-8d5a-4130-94a7-4842295a9062)
+
+If you are creating a new branch just fill out the name of the branch in the popup that appears, and then click 'Create'.
+
+Note: if you don't know exactly what are branches and are a bit confused just leave the branch as it was. Only change it if you know what they are used for.
+
+Then you can type in a message for what changes you made in the message field, and when you are ready click the 'Commit Staged' button. 
+![image](https://github.com/HueSamai/CementSource/assets/41068713/8d6af9f4-ba6a-41c0-a558-140e0533645c)
+
+If it was successful the message  and changes should disappear and a message in a yellow box should appear that says: 'Commit <something> created locally'
+![image](https://github.com/HueSamai/CementSource/assets/41068713/ba5a1281-d7f7-4508-9b14-7c0c5792457a)
+
+Committing will only create a new version of your project on your side (that's why it says Commit created locally) but it won't update on GitHub yet. To do that, we must click on the up arrow next to 'master', which is labelled 'Push', when we hover over it.
+![image](https://github.com/HueSamai/CementSource/assets/41068713/7d6e9955-c6fc-4c5a-998a-08d35c93fe35)
+
+After clicking it, it will take a while to upload all the changes before a new message in a yellow box will appear to say the push was a success.
+![image](https://github.com/HueSamai/CementSource/assets/41068713/1b6af351-0c8e-4bc3-bb2f-bced3cceaab8)
+
+
+ 
