@@ -28,7 +28,7 @@ To get it ready we still need to do two more things. Right click on your project
 
 Now double click on your project on the left in the solution explorer, and paste the following lines of code before the '</Project>' but after the '</ItemGroup>':
 
-```csharp
+```xml
   <Target Name="PostBuild" AfterTargets="PostBuildEvent">
 	<Exec Command="COPY &quot;$(TargetPath)&quot; build" />
   </Target>
