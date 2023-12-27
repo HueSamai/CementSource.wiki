@@ -26,7 +26,7 @@ Boom! You've created a project!
 
 To get it ready we still need to do two more things. Right click on your project, then click 'Add', and then on 'New Folder...', and call it: "build". Make sure it is spelled EXACTLY the same.
 
-Now double click on your project on the left in the solution explorer, and paste the following lines of code before the '</Project>' but after the '</ItemGroup>':
+Now double click on your project on the left in the solution explorer, and paste the following lines of code before the `</Project>` but after the `</ItemGroup>`:
 
 ```xml
   <Target Name="PostBuild" AfterTargets="PostBuildEvent">
