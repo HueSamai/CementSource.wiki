@@ -75,13 +75,19 @@ You also want to scroll down, hold in control (to select multiple files), and se
 Then you can click 'Add', in the bottom right.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/c9685ae6-8c3c-4711-847b-2bc4dccef426)
 
+***
+```
 Note: If you ever get an error saying you are missing a dependency, you will most probably find the '.dll' file in the 'Managed' folder. All of the Unity modules, for Physics, UI, Audio, etc. are found in this folder, and if you want to work with those things, you will need to add those dependencies.
+```
+***
 
 Then to add the 'Cement.dll', click 'Browse' again, and go back to your Gang Beasts' folder, but this time, go into your 'BepInEx' folder, then 'plugins', then 'Cement', and then select the 'Cement.dll' file, and click 'Add' in the bottom right.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/e55cba86-ba41-4f2c-a87f-dafe502224e3)
 
+
 Now you can click 'Ok', and then wait a bit for the menu to disappear and the '.dll' files to be added as dependencies.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/56571fb6-ed33-4c74-b2f2-db3981942dc0)
+
 
 ## Adding necessary files
 We need to add helper files for our Cement mod, which will be hosted somewhere online, so that Cement can access information of our mods, such as the Latest version of our mods, to know if it should install a later version, the message to display when our mod is loaded, and the latest version of the Cement file for our mod, so that if we ever add new dependencies or parameters, the cement file gets updated automatically.
@@ -90,6 +96,7 @@ You should go [here](https://github.com/HueSamai/CementSource/wiki/Cement-Files-
 
 To Add any file, right click on the Project you want to add the file to, then click on 'Add', and then 'New Item...'.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/74a6a6b2-6942-4343-845d-99dc193b13c3)
+
 
 A menu will pop up with a list of options to pick from. Pick the 'Text File' one.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/e8c4afc9-2cbe-4872-90dd-d3040a23f462)
@@ -106,7 +113,11 @@ Now let's create all the files we need. You don't have to do them in any specifi
 * You need to create a file to store the Latest Version of your mod. This can be called anything but I usually call mine 'version.txt'
 * You need to create a file to store the message that your mod displays. I usually call this 'message.txt'.
 
+***
+```
 Note: You don't actually need to a file for the message of your mod, but it is better practice to have one, in case you want to change it. Otherwise you can just have a static message in the Cement file. Also if your message file is modified, you don't need to publish a new version of the mod, because Cement fetches the message every time it loads the game, so it will automatically update, without you issuing a new version. Don't worry if you don't know how to publish a new version, it will be discussed later on.
+```
+***
 
 * You need to create a cement file. This file MUST have the '.cmt' extension, so when adding a file, make sure you delete the '.txt' extension and give it a '.cmt' one. The name of this file can be anything, but obviously it would be the best practice to call it the name of your mod.
 
@@ -162,7 +173,11 @@ https://github.com/HueSamai/TutorialModsSolution/raw/master/TutorialMod/message.
 
 But now if we want to create a link for our '.DLL' we can't just add the name of our file to the end, because it is in the build directory/folder. So we must add: build/{name of your mod}.dll
 
+***
+```
 Note: if you don't have a .DLL file it's because you haven't built your mod yet. Don't worry, just use the same name as your project name, and then just add '.dll' to it, or right click on your project in the solution explorer and click on "Build" and if that doesn't work, "Rebuild".
+```
+***
 
 Mine becomes:
 ```
@@ -179,6 +194,7 @@ https://github.com/HueSamai/TutorialModsSolution/raw/master/TutorialMod/Tutorial
 ```
 
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/459fa617-7081-4989-86e3-734ecc6a4c11)
+
 
 
 Hopefully you can now make links of your own without the need of my help, but you can always return this guide if you are struggling. We can now use these links to add values to our Cement file.
@@ -210,6 +226,7 @@ Then in Visual Studio, click on 'Git', at the top, and then 'Create Git Reposito
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/e242607f-1125-425e-a247-8d75c3891b3b)
 
 
+
 Make sure on the left you select 'GitHub' as the remote location.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/9cad9c3e-1a3f-45a4-ba4d-92633c67db41)
 
@@ -222,11 +239,15 @@ Under account, if you don't have any account selected, click on the button next 
 Then click on 'Create and Push' in the bottom right of the menu.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/33e9edbc-b4fd-4d87-91c7-34556dbf16db)
 
+
+
 ## Pushing changes to GitHub
 We need a way to actually upload the files to GitHub. It will automatically upload all the files in their current state when we first create the repo, but not constantly update them automatically. To update them we need to go to the 'Git' menu.
 
 To do this, click on 'Git' at the top of the Visual Studio window, next to 'View' and 'Project', and then select 'Commit or Stash...'.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/9796dcfa-eba6-4306-a676-8e9e5214b375)
+
+
 
 A new menu will pop up on the side, which will allow you to stage changes, which basically means select the changes you want to be committed and then pushed up to GitHub, and then commit and push those changes to GitHub.
 
@@ -234,29 +255,50 @@ You can stage a specific change to a file by hovering over that file then clicki
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/d1e0c39f-1f53-4f84-bda7-4f8e1a8f0b98)
 
 
+
+
 If you want to stage all the changes you made, then just click the '+' button next to the 'Changes' heading.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/f6eb1716-a514-4d39-8c97-d71e7631b5b6)
+
+
 
 If you want to change the branch you are committing to, you can click on the drop down box which has the name of the current branch right at the top of the menu, and then select a different branch, if there is one, or create a new branch by clicking on the 'New Branch' button. This allows you to either make changes to the development branch or the main branch, once you want to publish an update.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/be4925e0-6ff8-413f-8869-185f83bfc8d5)
 
+
+
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/6fe4e23f-8d5a-4130-94a7-4842295a9062)
+
+
 
 If you are creating a new branch just fill out the name of the branch in the popup that appears, and then click 'Create'.
 
+
+***
+```
 Note: if you don't know exactly what are branches and are a bit confused just leave the branch as it was. Only change it if you know what they are used for.
+```
+***
 
 Then you can type in a message for what changes you made in the message field, and when you are ready click the 'Commit Staged' button. 
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/8d6af9f4-ba6a-41c0-a558-140e0533645c)
 
+
+
 If it was successful the message  and changes should disappear and a message in a yellow box should appear that says: 'Commit <something> created locally'
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/ba5a1281-d7f7-4508-9b14-7c0c5792457a)
+
+
 
 Committing will only create a new version of your project on your side (that's why it says Commit created locally) but it won't update on GitHub yet. To do that, we must click on the up arrow next to 'master', which is labelled 'Push', when we hover over it.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/7d6e9955-c6fc-4c5a-998a-08d35c93fe35)
 
+
+
 After clicking it, it will take a while to upload all the changes before a new message in a yellow box will appear to say the push was a success.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/1b6af351-0c8e-4bc3-bb2f-bced3cceaab8)
+
+
 
 
  
