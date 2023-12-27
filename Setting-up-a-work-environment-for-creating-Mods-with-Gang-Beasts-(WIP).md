@@ -34,12 +34,12 @@ Your project is the item in the solution explorer which has the C# in the box ne
 
 <b>
 Note: if you can't find the solution explorer, click on 'View' right at the top of the Visual Studio window, next to 'Edit' and 'Git', and then click on 'Solution Explorer'.
-
 </b>
 
 <br>
-![image](https://github.com/HueSamai/CementSource/assets/41068713/fdd97910-af2b-4138-816b-b7dca204ab1b)
+![image](https://github.com/HueSamai/CementSource/assets/41068713/d0145364-9e4e-4a56-8fc5-725aceea6723)
 <br>
+
 ***
 
 Then click 'Add', and then on 'New Folder...'.
