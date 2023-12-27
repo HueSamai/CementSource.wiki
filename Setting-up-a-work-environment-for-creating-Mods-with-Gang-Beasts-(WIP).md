@@ -162,8 +162,9 @@ This is everything except the last path to the file I want. You might not know w
 
 Now once we have our base link we can just add the paths to our different files. All the paths are just the paths relative to our mod's directory. So for the version, since my file is just called 'version.txt' and is in the root folder, I'm just going to add 'version.txt' to the end of my base link. So it becomes:
 
-https://github.com/HueSamai/TutorialModsSolution/raw/master/TutorialMod/<ins>version.txt</ins>
-
+```
+https://github.com/HueSamai/TutorialModsSolution/raw/master/TutorialMod/version.txt
+```
 
 As you can see in the photo, my 'version.txt' file is in the root mod folder.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/64783028-267d-40fa-8817-eb9deb97aac2)
