@@ -9,7 +9,8 @@ Here you will find tutorials and API references for everyone's favorite BepInEx-
 
 # Where to Start
 For most users, you only need to install Cement, using the guide below. If you are interested in contributing, [set up a build environment](https://github.com/TheUltimateNuke/CementSource/wiki/Home#building-with-fresh-cement) as well.  
-And for the mod developers, [here is how to set up a modding environment in Visual Studio Community.](https://github.com/HueSamai/CementSource/wiki/Setting-up-a-work-environment-for-creating-Mods-with-Gang-Beasts-(WIP))  
+
+And for the mod developers, [here is how to set up a modding environment in Visual Studio Community.](https://github.com/HueSamai/CementSource/wiki/Setting-up-a-work-environment-for-creating-Cement-mods)  
 
 ## Installing Cement
 Installing Cement is simple!  
