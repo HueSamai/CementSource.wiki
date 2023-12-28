@@ -26,8 +26,13 @@ Then click 'Create'. It will take a bit to create your project, just wait.
 Once it's done you should see a screen like this:
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/9142a77c-49d9-46f9-aeac-6d7c5a6d7f73)
 
-Now we are going to create a build folder.
+And boom! You've created a project!
 
+Our project still needs to be setup, however, so check the below section 'Managing mods' so that you can setup your project correctly, to start developing mods.
+
+# Managing mods
+
+## Creating a build folder
 Right click on your project.
 Your project is the item in the solution explorer which has the C# in the box next to the name:
 <br/>
@@ -48,8 +53,6 @@ Note: if you can't find the solution explorer, click on 'View' right at the top 
 
 ***
 
-
-
 Then click 'Add', and then on 'New Folder...'.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/316652a3-50d2-4b48-91bb-40bfda6c03e8)
 
@@ -68,22 +71,8 @@ It should look like this:
 
 This will just make it so that our '.DLL' (Dynamic Linked Library), the file that contains all the code of our mod, is in an easier to access location, so that it makes setting up our Cement file a bit easier.
 
-And boom! You've created a project!
-
-# Managing mods
-
-## Creating a new mod project
-To create a new mod project in your solution, right click on your solution in the Solution Explorer on the left, or click on File in the menu at the top, on the left. 
-
-Then select 'Add', and 'New Project'. The menus will be similar to the above 'Creating a solution and project' section.
-
-You must select a 'Class Library' project, like before, then click 'Next'. 
-There won't be a solution name field, so just fill out the project name, which is the name of your mod, and DON'T change the location, then click 'Next', and then 'Create', on the next page.
-
-Repeat the process of creating a 'build' folder, discussed in the previous section.
-
 ## Adding dependencies
-You are going to need to add dependencies, so that your project can access the code from other projects, especially from Cement and Gang Beasts.
+You are going to need to add dependencies, so that your project can access the code from other projects, especially from Cement and Gang Beasts. Adding a dependency just tells Visual Studio you want to use the code from a source, and also when Cement loads in your mod, it knows which other sources of code it must add. 
 
 I'm going to go through the process of adding the required Gang Beasts '.dll's, and the 'Cement.dll', which contains the source code of Cement, but the process for adding another dependency is the same.
 
@@ -259,6 +248,16 @@ LatestVersion=https://github.com/HueSamai/TutorialModsSolution/raw/master/Tutori
 Yours should look similar.
 
 Okay but before going, we still need to push our changes to GitHub, because if we created these files on our machine it doesn't automatically create them on GitHub, so remember to push your changes to GitHub. Look in the below section to see how to do that, if you don't know or can't remember.
+
+## Creating a new mod project
+To create a new mod project in your solution, right click on your solution in the Solution Explorer on the left, or click on File in the menu at the top, on the left. 
+
+Then select 'Add', and 'New Project'. The menus will be similar to the above 'Creating a solution and project' section.
+
+You must select a 'Class Library' project, like before, then click 'Next'. 
+There won't be a solution name field, so just fill out the project name, which is the name of your mod, and DON'T change the location, then click 'Next', and then 'Create', on the next page.
+
+Now repeat all the previously discussed steps to setup your mod project. Yes you're going to have to add all the dependencies again, and create a build folder, but you won't have to setup a GitHub repo.
 
 # Hosting files on GitHub
 
