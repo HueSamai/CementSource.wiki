@@ -28,9 +28,9 @@ Once it's done you should see a screen like this:
 
 And boom! You've created a project!
 
-Our project still needs to be setup, however, so check the below section 'Managing mods' so that you can setup your project correctly, to start developing mods.
+Our project still needs to be setup, however, so check the below section 'Managing mod projects' so that you can setup your project correctly, to start developing mods.
 
-# Managing mods
+# Managing mod projects
 
 ## Creating a build folder
 Right click on your project.
