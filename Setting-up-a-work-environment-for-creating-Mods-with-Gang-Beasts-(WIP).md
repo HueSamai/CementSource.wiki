@@ -3,7 +3,11 @@ This page covers a good workflow for creating mods for Gang Beasts, using Cement
 To briefly explain, we are going to create a solution to house all of our Mod C# projects, and also make all of our Mods be stored in the same GitHub repo.
 
 # Downloading Visual Studio
-I'm leaving this blank for now. Just download Visual Studio as well as .NET
+We are going to be using a program called Visual Studio to program in and to manage our mod files.
+
+To download Visual Studio, go [here](https://visualstudio.microsoft.com/vs/community/).
+
+The programming language we are going to be using is C#, because it is the language Gang Beasts is written in, and for it to work we need to install the .NET framework. You can install that [here](https://dotnet.microsoft.com/en-us/download).
 
 # Creating a solution and project
 Open Visual Studio, and select the 'Create a new project' option on the right.
