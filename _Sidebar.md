@@ -10,5 +10,5 @@ _[Home and installation guide](https://github.com/HueSamai/CementSource/wiki)_
 * [Modules](https://github.com/HueSamai/CementSource/wiki/Modules)
    * [InputModule](https://github.com/HueSamai/CementSource/wiki/Input-Module)
    * [PoolingModule]() (link pending)
-   * [SceneModule]() (link pending)
+   * [SceneModule](https://github.com/HueSamai/CementSource/wiki/SceneModule)
    * [HookModule]() (link pending)
