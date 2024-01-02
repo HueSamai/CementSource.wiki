@@ -2,13 +2,7 @@ Before reading this page you are going to want to first read the wiki page on [s
 
 If you've already read that, then you're good to go and to begin programming!
 
-***
-
-<b>
-Note: nothing explained in the wiki page on setting up a modding environment will be explained in full detail on this page. So if you have forgotten how to do something, go back to that wiki page.
-</b>
-
-***
+> **_NOTE:_** nothing explained in the wiki page on setting up a modding environment will be explained in full detail on this page. So if you have forgotten how to do something, go back to that wiki page.
 
 # Explanation of how code gets loaded into Gang Beasts
 
@@ -32,15 +26,9 @@ Your screen should look something similar to this:
 ## Explanation of the structure of C#
 Okay so before we get to coding, let me explain quickly how code is structured in C#. 
 
-***
+> **_NOTE:_** This section is going to contain a lot of information. It's okay if you don't fully get all of it. This is just to help you make a little more sense of what's going on. Don't feel like you have to memorise any of this.
 
-<b>
-Note: This section is going to contain a lot of information. It's okay if you don't fully get all of it. This is just to help you make a little more sense of what's going on. Don't feel like you have to memorise any of this.
-
-Also, a lot of the terminology used is NOT accurate or correct, but is just used to make understanding the code a lot easier.
-</b>
-
-***
+> **_NOTE:_** A lot of the terminology used is NOT accurate or correct, but is just used to make understanding the code a lot easier.
 
 At the beginning of our C# file we tell the compiler which namespaces (sections of libraries of code) our code needs. That's why the first line of this automatically generated C# file is:
 ```csharp
