@@ -101,12 +101,9 @@ You also want to scroll down, hold in control (to select multiple files), and se
 Then you can click 'Add', in the bottom right.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/c9685ae6-8c3c-4711-847b-2bc4dccef426)
 
-***
 
->__NOTE__: If you ever get an error saying you are missing a dependency, you will most probably find the '.dll' file in the 'Managed' folder. All of the Unity modules, for Physics, UI, Audio, etc. are found in this folder, and if you want to work with those things, you will need to add those dependencies.
+>_NOTE_: If you ever get an error saying you are missing a dependency, you will most probably find the '.dll' file in the 'Managed' folder. All of the Unity modules, for Physics, UI, Audio, etc. are found in this folder, and if you want to work with those things, you will need to add those dependencies.
 
-
-***
 
 Then to add the 'Cement.dll', click 'Browse' again, and go back to your Gang Beasts' folder, but this time, go into your 'BepInEx' folder, then 'plugins', then 'Cement', and then select the 'Cement.dll' file, and click 'Add' in the bottom right.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/e55cba86-ba41-4f2c-a87f-dafe502224e3)
