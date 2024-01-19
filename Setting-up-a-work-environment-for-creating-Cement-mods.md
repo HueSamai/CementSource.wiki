@@ -39,11 +39,8 @@ Your project is the item in the solution explorer which has the C# in the box ne
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/3516a02f-914e-47e6-8a90-fb273e2efc27)
 <br/>
 
-***
 
-<b>
-Note: if you can't find the solution explorer, click on 'View' right at the top of the Visual Studio window, next to 'Edit' and 'Git', and then click on 'Solution Explorer'.
-</b>
+> **_NOTE:_**: if you can't find the solution explorer, click on 'View' right at the top of the Visual Studio window, next to 'Edit' and 'Git', and then click on 'Solution Explorer'.
 
 <br/>
 
@@ -102,7 +99,7 @@ Then you can click 'Add', in the bottom right.
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/c9685ae6-8c3c-4711-847b-2bc4dccef426)
 
 
->_NOTE_: If you ever get an error saying you are missing a dependency, you will most probably find the '.dll' file in the 'Managed' folder. All of the Unity modules, for Physics, UI, Audio, etc. are found in this folder, and if you want to work with those things, you will need to add those dependencies.
+> **_NOTE:_** If you ever get an error saying you are missing a dependency, you will most probably find the '.dll' file in the 'Managed' folder. All of the Unity modules, for Physics, UI, Audio, etc. are found in this folder, and if you want to work with those things, you will need to add those dependencies.
 
 
 Then to add the 'Cement.dll', click 'Browse' again, and go back to your Gang Beasts' folder, but this time, go into your 'BepInEx' folder, then 'plugins', then 'Cement', and then select the 'Cement.dll' file, and click 'Add' in the bottom right.
@@ -139,13 +136,8 @@ Now let's create all the files we need. You don't have to do them in any specifi
 * You need to create a file to store the Latest Version of your mod. This can be called anything but I usually call mine 'version.txt'
 * You need to create a file to store the message that your mod displays. I usually call this 'message.txt'.
 
-***
 
-<b>
-Note: You don't actually need to a file for the message of your mod, but it is better practice to have one, in case you want to change it. Otherwise you can just have a static message in the Cement file. Also if your message file is modified, you don't need to publish a new version of the mod, because Cement fetches the message every time it loads the game, so it will automatically update, without you issuing a new version. Don't worry if you don't know how to publish a new version, it will be discussed later on.
-</b>
-
-***
+> **_NOTE:_** You don't actually need to a file for the message of your mod, but it is better practice to have one, in case you want to change it. Otherwise you can just have a static message in the Cement file. Also if your message file is modified, you don't need to publish a new version of the mod, because Cement fetches the message every time it loads the game, so it will automatically update, without you issuing a new version. Don't worry if you don't know how to publish a new version, it will be discussed later on.
 
 * You need to create a cement file. This file MUST have the '.cmt' extension, so when adding a file, make sure you delete the '.txt' extension and give it a '.cmt' one. The name of this file can be anything, but obviously it would be the best practice to call it the name of your mod.
 
@@ -202,13 +194,7 @@ https://github.com/HueSamai/TutorialModsSolution/raw/master/TutorialMod/message.
 
 But now if we want to create a link for our '.DLL' we can't just add the name of our file to the end, because it is in the build directory/folder. So we must add: build/{name of your mod}.dll
 
-***
-
-<b>
-Note: if you don't have a .DLL file it's because you haven't built your mod yet. Don't worry, just use the same name as your project name, and then just add '.dll' to it, or right click on your project in the solution explorer and click on "Build" and if that doesn't work, "Rebuild".
-</b>
-
-***
+> **_NOTE:_** if you don't have a .DLL file it's because you haven't built your mod yet. Don't worry, just use the same name as your project name, and then just add '.dll' to it, or right click on your project in the solution explorer and click on "Build" and if that doesn't work, "Rebuild".
 
 Mine becomes:
 ```
@@ -330,13 +316,9 @@ If you want to change the branch you are committing to, you can click on the dro
 If you are creating a new branch just fill out the name of the branch in the popup that appears, and then click 'Create'.
 
 
-***
 
-<b>
-Note: if you don't know exactly what are branches and are a bit confused just leave the branch as it was. Only change it if you know what they are used for.
-</b>
+> **_NOTE:_** if you don't know exactly what are branches and are a bit confused just leave the branch as it was. Only change it if you know what they are used for.
 
-***
 
 Then you can type in a message for what changes you made in the message field, and when you are ready click the 'Commit Staged' button. 
 
