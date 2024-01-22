@@ -24,5 +24,30 @@ Your screen should look something similar to this:
 ![image](https://github.com/HueSamai/CementSource/assets/41068713/e5434d1d-2a2e-4877-bd01-68362d49fa90)
 
 ## Explanation of the structure of C#
-In C#, we organise code in `namespaces`. `Namespaces` contain `classes`, which we'll get to in a second. We divide classes into namespaces so that we can tell the compiler which bits of libraries or code our program uses to function. This is where the `using` keyword comes in.
+In C#, we organise code in `namespaces`. `Namespaces` contain `classes`, which we'll get to in a second. We divide classes into namespaces so that we can tell the compiler which bits of libraries or code our program uses to function. This is where the `using` keyword comes in. 
 
+When you create a new C# file you will see at the beginning it will have one or more `using` statements. Mine has just one:
+
+```csharp
+using System;
+```
+
+`Using` statements, always come first in our C# file, above anything else.
+
+This just tells the compiler that we want to use classes that are found in the `System` namespace. If we didn't include this at the top, we wouldn't be able to use classes from there, and if we tried to we would get an error. We refer to this as including a namespace.
+
+We include a namespace by typing `using`, followed by the name of the namespace we want to include, in this case `System`, and then we put a semi-colon at the end to let the compiler know this is the end of a statement.
+
+>**IMPORTANT:** ALL statements end with a `semi-colon`. I will touch on this later again.
+
+>**_NOTE:_** You don't have to define classes in namespaces. You can leave out the namespace and then the class is global, and if people are using a DLL, which contains your class, they can write code using it, without including a namespace (putting a `using` statement at the top).
+
+We are going to have to tell the compiler we want to include the `CementTools` namespace, so that we can have access to the classes in Cement, which will allow us to program mods.
+
+First try and do this yourself, and then check back to see if you could figure it out on your own.
+
+You can include the `CementTools` namespace by typing in the line after the first `using` statement the following line of code:
+
+```csharp
+using CementTools;
+```
