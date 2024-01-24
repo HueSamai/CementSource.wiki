@@ -4,5 +4,5 @@ Refer to the list below for individual module documentation and reference.
 ***
 - [InputModule](https://github.com/HueSamai/CementSource/wiki/Input-Module): get inputs associated with a player's beast.
 - [PoolingModule]() (link pending)
-- [SceneModule]() (link pending)
+- [SceneModule](https://github.com/HueSamai/CementSource/wiki/SceneModule)
 - [HookModule]() (link pending)
