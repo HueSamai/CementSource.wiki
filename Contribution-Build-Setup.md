@@ -33,6 +33,7 @@ dotnet build
 Good luck on your Cement journey!
 
 ## Visual Studio Community - [Download](https://visualstudio.microsoft.com/vs/community/)
+> **WARNING**: This guide is **incomplete.** Only attempt to continue if you know how to Google.
 
 - Start by installing VS Community via the link above.
     - Once installed and inside VS Community, you should be at a welcome page, with buttons somewhere giving you options for creating a new project.  
@@ -42,4 +43,3 @@ Good luck on your Cement journey!
 - Set a path you'd like to contain the source code.
 - Click ``Create``. 
     - After a little while it should drop you into the IDE.
-- TBC
