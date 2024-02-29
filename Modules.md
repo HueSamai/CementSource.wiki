@@ -6,3 +6,4 @@ Refer to the list below for individual module documentation and reference.
 - [PoolingModule]() (link pending)
 - [SceneModule](https://github.com/HueSamai/CementSource/wiki/SceneModule): allows custom maps to be loaded.
 - [HookModule]() (link pending)
+- [NotificationModule]() (link pending)
