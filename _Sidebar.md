@@ -13,3 +13,4 @@ _[Home and installation guide](https://github.com/HueSamai/CementSource/wiki)_
    * [PoolingModule]() (link pending)
    * [SceneModule](https://github.com/HueSamai/CementSource/wiki/SceneModule)
    * [HookModule]() (link pending)
+   * [NotificationModule]() (link pending)
